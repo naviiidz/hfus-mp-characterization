@@ -219,5 +219,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Contact
 
-For questions or issues, please contact [email] or open an issue on GitHub.
+For questions or issues, please contact navid.zarrabi@torontomu.ca or open an issue on GitHub.
 
